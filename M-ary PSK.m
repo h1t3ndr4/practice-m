@@ -1,5 +1,3 @@
-// Title: Simulation study of Performance of M-ary PSK.
-
 clc; 
 close all;
 EbN0dB=-4:1:24;
@@ -23,3 +21,4 @@ ylabel('Probability of BER Error - log10(Pb)');
 xlabel('Eb/N0 (dB)');
 title('Probability of BER Error log10(Pb) Vs Eb/N0'); 
 grid on;
+
